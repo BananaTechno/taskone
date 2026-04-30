@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background gradasi */
+body {
+    background: linear-gradient(135deg, #2d3ecf, #4f8dfd);
+    padding: 30px;
+}
+
+/* Container utama (card besar) */
+.container {
+    background: #f4f4f4;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Navbar */
+nav {
+    background: linear-gradient(to right, #1e5aa8, #3c8ce7);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero img {
+    width: 350px;
+    border-radius: 15px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #1e5aa8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    align-items: center;
+    
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+.about h2 {
+    color: #1e5aa8;
+    margin-bottom: 5px;
+}
+
+.about p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.biodata {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.box {
+    background: #eaeaea;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.b1 {
+    background: #eaeaea;
+    padding: 12px;
+    color: #1e5aa8;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.btn {
+    align-items: center;
+}
+
+/* Portfolio */
+.portfolio {
+    text-align: center;
+    padding: 40px;
+}
+
+.portfolio h2 {
+    color: #1e5aa8;
+    margin-bottom: 20px;
+}
+
+.porto-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #eaeaea;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h4 {
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #1e5aa8, #3c8ce7);
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

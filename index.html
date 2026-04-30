@@ -2,108 +2,81 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Website Sederhana</title>
+    <title>Website Modern</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header / Menu -->
-    <table border="1" width="100%">
-        <tr>
-               <td align="center">
-                Header
-            </td>
-            <td align="center">
-                Biodata 
-            </td>
-            <td align="center">
-                Portofolio
-            </td>
-        </tr>
-    </table>
+<div class="container">
 
-    <!-- Section 2: Hero -->
-    <table border="1" width="100%">
-        <tr>
-            <td width="50%">
-                <h2>Selamat Datang di Website Saya</h2>
-                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
-            </td>
-            <td width="50%" align="center">
-                <img alt="Gambar">
-            </td>
-        </tr>
-    </table>
+    <!-- Navbar -->
+    <nav>
+        <h3><a href="img/logo.png">Logo</h3>
+        <ul>
+            <li><a href="#">Header</a></li>
+            <li><a href="#">Biodata</a></li>
+            <li><a href="#">Portofolio</a></li>
+        </ul>
+    </nav>
 
-    <!-- Section 3: About Me -->
-    <table border="1" width="100%">
-        <tr>
-            <td align="center">
-                <h2>About Me</h2>
-                <p>A brief introduction about myself</p>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <table width="100%" border="1">
-                    <tr>
-                        <td align="center">Full Name</td>
-                        <td align="center">Education</td>
-                        <td align="center">Pekerjaan</td>
-                    </tr>
-                    <tr>
-                        <td align="center">Contact</td>
-                        <td align="center">Hobi</td>
-                        <td align="center">Alamat</td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Selamat Datang di Website Saya</h2>
+            <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+            <button class="btn">Pelajari Lebih Lanjut</button>
+        </div>
+        <img src="img/pass foto.jpg">
+    </section>
 
-<!-- Section Portofolio -->
-<table border="1" width="100%">
-    <tr>
-        <td align="center">
-            <h2>Portofolio</h2>
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <table border="1" width="100%">
-                
-                <!-- Baris 1 -->
-                <tr>
-                    <td align="center">
-                        <img src="https://via.placeholder.com/200" alt="Proyek 1"><br><br>
-                        <b>Proyek 1</b><br>
-                        Deskripsi proyek 1
-                    </td>
-                    <td align="center">
-                        <img src="https://via.placeholder.com/200" alt="Proyek 2"><br><br>
-                        <b>Proyek 2</b><br>
-                        Deskripsi proyek 2
-                    </td>
-                </tr>
+    <!-- About -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>A brief introduction about myself</p>
 
-                <!-- Baris 2 -->
-                <tr>
-                    <td align="center">
-                        <img src="https://via.placeholder.com/200" alt="Proyek 3"><br><br>
-                        <b>Proyek 3</b><br>
-                        Deskripsi proyek 3
-                    </td>
-                    <td align="center">
-                        <img src="https://via.placeholder.com/200" alt="Proyek 4"><br><br>
-                        <b>Proyek 4</b><br>
-                        Deskripsi proyek 4
-                    </td>
-                </tr>
+        <div class="biodata">
+            <div class="box"><b class="b1">Full Name:</b> Yuki</div>
+            <div class="box"><b class="b1">Education:</b> S1 Informatika</div>
+            <div class="box"><b class="b1">Pekerjaan:</b> Programmer</div>
+            <div class="box"><b class="b1">Contact:</b> Yuki@example.com</div>
+            <div class="box"><b class="b1">Hobi:</b> Playing Game, Coding</div>
+            <div class="box"><b class="b1">Alamat:</b> Jakarta</div>
+        </div>
+    </section>
 
-            </table>
-        </td>
-    </tr>
-</table>
+    <!-- Portfolio -->
+    <section class="portfolio">
+        <h2>Portofolio</h2>
+
+        <div class="porto-grid">
+            <div class="card">
+                <img src="img/Desain kamar.png">
+                <h4>Proyek 1</h4>
+                <p>Desain Kamar Menggunakan Blender</p>
+            </div>
+
+            <div class="card">
+                <img src="img/game.jpg">
+                <h4>Proyek 2</h4>
+                <p>Membuat Game Balap Gocart Menggukana Core Engine</p>
+            </div>
+
+            <div class="card">
+                <img src="img/Website.png">
+                <h4>Proyek 3</h4>
+                <p>Membuat Website PLN Menggunakan PHPRAD</p>
+            </div>
+        </div>
+    </section>
+
+  
+</div>
 
 </body>
-</html>
+ 
+<!-- Footer -->
+    <footer>
+        © 2026 Yuki. All rights reserved.
+    </footer>
 
+</html>
